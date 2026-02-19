@@ -1,0 +1,5 @@
+{
+  "name": "SimAntics: Colony Simulator",
+  "description": "A 3D ant colony simulation inspired by SimAnt. Manage your colony, forage for food, and consult with the AI Myrmecologist.",
+  "requestFramePermissions": []
+}
